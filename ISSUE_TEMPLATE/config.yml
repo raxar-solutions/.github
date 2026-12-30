@@ -5,4 +5,4 @@ contact_links:
     about: Si eres cliente o quieres contratar RAXAR · usa el formulario público (no abras issue).
   - name: Vulnerabilidad de seguridad
     url: mailto:security@raxar.es
-    about: Reportar vulnerabilidades vía email cifrado · NO abrir issue público.
+    about: Reportar vulnerabilidades por correo privado · NO abrir issue público.
